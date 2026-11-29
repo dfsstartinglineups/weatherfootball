@@ -13049,6 +13049,16 @@
         "roof": "Open",
         "surface": "Grass"
     },
+    "12007": {
+        "city": "La Plata",
+        "country": "Argentina",
+        "id": "12007",
+        "lat": -34.92126,
+        "lon": -57.95442,
+        "name": "Estadio \u00danico Diego Armando Maradona",
+        "roof": "Open",
+        "surface": "Grass"
+    },
     "12008": {
         "city": "Saint-Renan",
         "country": "France",
@@ -13056,6 +13066,16 @@
         "lat": 48.43114,
         "lon": -4.62168,
         "name": "Stade Municipal de Pen Ar Gu\u00e9ar",
+        "roof": "Open",
+        "surface": "Grass"
+    },
+    "12009": {
+        "city": "Ulis",
+        "country": "France",
+        "id": "12009",
+        "lat": -12.05736,
+        "lon": 34.7245,
+        "name": "Stade Jean-Marc Salinier 1",
         "roof": "Open",
         "surface": "Grass"
     },
@@ -13099,6 +13119,16 @@
         "roof": "Open",
         "surface": "Grass"
     },
+    "12015": {
+        "city": "Reunion Island",
+        "country": "France",
+        "id": "12015",
+        "lat": 46.0,
+        "lon": 2.0,
+        "name": "Stade Michel-Volnay",
+        "roof": "Open",
+        "surface": "Grass"
+    },
     "12016": {
         "city": "Bayonne",
         "country": "France",
@@ -13139,6 +13169,16 @@
         "roof": "Open",
         "surface": "Grass"
     },
+    "12022": {
+        "city": "",
+        "country": "France",
+        "id": "12022",
+        "lat": 46.0,
+        "lon": 2.0,
+        "name": "Stade des Fraries 1",
+        "roof": "Open",
+        "surface": "Grass"
+    },
     "12023": {
         "city": "",
         "country": "France",
@@ -13156,6 +13196,26 @@
         "lat": 48.93307,
         "lon": 7.46404,
         "name": "Stade \u00c9ric Riffel",
+        "roof": "Open",
+        "surface": "Grass"
+    },
+    "12030": {
+        "city": "Baerum",
+        "country": "Norway",
+        "id": "12030",
+        "lat": 59.94148,
+        "lon": 10.50273,
+        "name": "Nadderud Stadion",
+        "roof": "Open",
+        "surface": "Grass"
+    },
+    "12037": {
+        "city": "Jakarta",
+        "country": "Indonesia",
+        "id": "12037",
+        "lat": -6.21462,
+        "lon": 106.84513,
+        "name": "Supersoccer Arena",
         "roof": "Open",
         "surface": "Grass"
     },
@@ -23039,6 +23099,16 @@
         "roof": "Open",
         "surface": "Grass"
     },
+    "8348": {
+        "city": "Lyon",
+        "country": "France",
+        "id": "8348",
+        "lat": 45.74906,
+        "lon": 4.84789,
+        "name": "Stade Courtois Fillot",
+        "roof": "Open",
+        "surface": "Grass"
+    },
     "8360": {
         "city": "Canberra",
         "country": "Australia",
@@ -25236,6 +25306,16 @@
         "lat": 40.87618,
         "lon": 14.5195,
         "name": "Stadio Teofilo Patini",
+        "roof": "Open",
+        "surface": "Grass"
+    },
+    "9652": {
+        "city": "Burton-upon-Trent, Staffordshire",
+        "country": "England",
+        "id": "9652",
+        "lat": 52.80728,
+        "lon": -1.64263,
+        "name": "St. George's Park National Football Centre",
         "roof": "Open",
         "surface": "Grass"
     },
