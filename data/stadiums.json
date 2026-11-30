@@ -3539,6 +3539,16 @@
         "roof": "Open",
         "surface": "Grass"
     },
+    "10769": {
+        "city": "Algiers",
+        "country": "Algeria",
+        "id": "10769",
+        "lat": 36.73225,
+        "lon": 3.08746,
+        "name": "Stade du 5 Juillet",
+        "roof": "Open",
+        "surface": "Grass"
+    },
     "10770": {
         "city": "Salvador",
         "country": "Brazil",
@@ -12069,6 +12079,16 @@
         "roof": "Open",
         "surface": "Grass"
     },
+    "11893": {
+        "city": "Ch\u00fcmoukedima",
+        "country": "India",
+        "id": "11893",
+        "lat": 22.0,
+        "lon": 79.0,
+        "name": "Ch\u00fcmoukedima Football Stadium",
+        "roof": "Open",
+        "surface": "Grass"
+    },
     "11894": {
         "city": "",
         "country": "India",
@@ -13196,6 +13216,16 @@
         "lat": 48.93307,
         "lon": 7.46404,
         "name": "Stade \u00c9ric Riffel",
+        "roof": "Open",
+        "surface": "Grass"
+    },
+    "12029": {
+        "city": "Monastir",
+        "country": "Tunisia",
+        "id": "12029",
+        "lat": 35.77799,
+        "lon": 10.82617,
+        "name": "Stade Mustapha Ben Jannet",
         "roof": "Open",
         "surface": "Grass"
     },
