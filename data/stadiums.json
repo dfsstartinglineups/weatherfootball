@@ -3869,6 +3869,16 @@
         "roof": "Open",
         "surface": "Grass"
     },
+    "10805": {
+        "city": "Ponferrada",
+        "country": "Spain",
+        "id": "10805",
+        "lat": 42.54664,
+        "lon": -6.59619,
+        "name": "El Toral\u00edn",
+        "roof": "Open",
+        "surface": "Grass"
+    },
     "10807": {
         "city": "Melbourne",
         "country": "Australia",
@@ -13219,6 +13229,16 @@
         "roof": "Open",
         "surface": "Grass"
     },
+    "12025": {
+        "city": "",
+        "country": "France",
+        "id": "12025",
+        "lat": 46.0,
+        "lon": 2.0,
+        "name": "Camp Municipal d'Olot",
+        "roof": "Open",
+        "surface": "Grass"
+    },
     "12029": {
         "city": "Monastir",
         "country": "Tunisia",
@@ -16269,6 +16289,16 @@
         "roof": "Open",
         "surface": "Grass"
     },
+    "3469": {
+        "city": "Huesca",
+        "country": "Spain",
+        "id": "3469",
+        "lat": 42.13615,
+        "lon": -0.4087,
+        "name": "Estadio El Alcoraz",
+        "roof": "Open",
+        "surface": "Grass"
+    },
     "3470": {
         "city": "Rotterdam",
         "country": "Netherlands",
@@ -16779,6 +16809,16 @@
         "roof": "Open",
         "surface": "Grass"
     },
+    "3921": {
+        "city": "Bern",
+        "country": "Switzerland",
+        "id": "3921",
+        "lat": 46.94809,
+        "lon": 7.44744,
+        "name": "Wankdorf Stadium",
+        "roof": "Open",
+        "surface": "Grass"
+    },
     "3923": {
         "city": "Podgorica",
         "country": "Montenegro",
@@ -16846,6 +16886,16 @@
         "lat": 28.10178,
         "lon": -15.41573,
         "name": "Estadio Gran Canaria",
+        "roof": "Open",
+        "surface": "Grass"
+    },
+    "4031": {
+        "city": "Cartagena",
+        "country": "Spain",
+        "id": "4031",
+        "lat": 37.60197,
+        "lon": -0.98397,
+        "name": "Estadio Cartagonova",
         "roof": "Open",
         "surface": "Grass"
     },
@@ -18226,6 +18276,16 @@
         "lat": 21.78254,
         "lon": -72.25206,
         "name": "TCIFA National Stadium",
+        "roof": "Open",
+        "surface": "Grass"
+    },
+    "5071": {
+        "city": "Singapore",
+        "country": "Singapore",
+        "id": "5071",
+        "lat": 1.28967,
+        "lon": 103.85007,
+        "name": "Bishan Stadium",
         "roof": "Open",
         "surface": "Grass"
     },
@@ -22059,6 +22119,16 @@
         "roof": "Open",
         "surface": "Grass"
     },
+    "7523": {
+        "city": "Aizawl",
+        "country": "India",
+        "id": "7523",
+        "lat": 23.72894,
+        "lon": 92.71791,
+        "name": "Rajiv Gandhi Stadium",
+        "roof": "Open",
+        "surface": "Grass"
+    },
     "7525": {
         "city": "Imphal",
         "country": "India",
@@ -23406,6 +23476,16 @@
         "lat": 35.01424,
         "lon": -85.2519,
         "name": "CHI Memorial Stadium",
+        "roof": "Open",
+        "surface": "Grass"
+    },
+    "8518": {
+        "city": "Antalya",
+        "country": "T\u00fcrkiye",
+        "id": "8518",
+        "lat": 36.90812,
+        "lon": 30.69556,
+        "name": "Arslan Zeki Demirci Spor Kompleksi Stadyumu",
         "roof": "Open",
         "surface": "Grass"
     },
@@ -25086,6 +25166,16 @@
         "lat": 47.22186,
         "lon": 2.0684,
         "name": "Stade de Brouhot",
+        "roof": "Open",
+        "surface": "Grass"
+    },
+    "9487": {
+        "city": "Baraki",
+        "country": "Algeria",
+        "id": "9487",
+        "lat": 36.66655,
+        "lon": 3.09606,
+        "name": "Stade de Nelson Mandela",
         "roof": "Open",
         "surface": "Grass"
     },
@@ -32703,6 +32793,16 @@
         "city": "",
         "country": "",
         "id": "tadley-calleva",
+        "lat": 0.0,
+        "lon": 0.0,
+        "name": "Venue Unlisted",
+        "roof": "Open",
+        "surface": "Grass"
+    },
+    "tanzania-women": {
+        "city": "",
+        "country": "",
+        "id": "tanzania-women",
         "lat": 0.0,
         "lon": 0.0,
         "name": "Venue Unlisted",
