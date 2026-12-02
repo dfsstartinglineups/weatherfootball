@@ -2369,6 +2369,16 @@
         "roof": "Open",
         "surface": "Grass"
     },
+    "10642": {
+        "city": "Miranda de Ebro",
+        "country": "Spain",
+        "id": "10642",
+        "lat": 42.6865,
+        "lon": -2.94695,
+        "name": "Estadio Municipal de Anduva",
+        "roof": "Open",
+        "surface": "Grass"
+    },
     "10643": {
         "city": "Santander",
         "country": "Spain",
@@ -13179,6 +13189,16 @@
         "roof": "Open",
         "surface": "Grass"
     },
+    "12018": {
+        "city": "Podgorica",
+        "country": "Montenegro",
+        "id": "12018",
+        "lat": 42.44124,
+        "lon": 19.26309,
+        "name": "Stadion na Stari Aerodrom",
+        "roof": "Open",
+        "surface": "Grass"
+    },
     "12019": {
         "city": "Le Plessis-Belleville",
         "country": "France",
@@ -13236,6 +13256,16 @@
         "lat": 46.0,
         "lon": 2.0,
         "name": "Camp Municipal d'Olot",
+        "roof": "Open",
+        "surface": "Grass"
+    },
+    "12027": {
+        "city": "Baku",
+        "country": "Azerbaijan",
+        "id": "12027",
+        "lat": 40.37767,
+        "lon": 49.89201,
+        "name": "Bayil Arena",
         "roof": "Open",
         "surface": "Grass"
     },
@@ -22019,6 +22049,16 @@
         "roof": "Open",
         "surface": "Grass"
     },
+    "7474": {
+        "city": "Toyota Stadium",
+        "country": "USA",
+        "id": "7474",
+        "lat": 38.67351,
+        "lon": 29.4058,
+        "name": "Toyota Stadium",
+        "roof": "Open",
+        "surface": "Grass"
+    },
     "7480": {
         "city": "Glasgow",
         "country": "Scotland",
@@ -23186,6 +23226,16 @@
         "lat": 35.29369,
         "lon": -2.93833,
         "name": "La Espiguera",
+        "roof": "Open",
+        "surface": "Grass"
+    },
+    "8325": {
+        "city": "Zamora",
+        "country": "Spain",
+        "id": "8325",
+        "lat": 41.50633,
+        "lon": -5.74456,
+        "name": "Estadio Ruta de la Plata",
         "roof": "Open",
         "surface": "Grass"
     },

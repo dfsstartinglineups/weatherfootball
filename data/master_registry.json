@@ -1,8 +1,8 @@
 {
     "leagues": {
         "afc-champions-league-elite": {
-            "last_crossover_date": "2026-12-01",
-            "last_updated": 1796197546.160539,
+            "last_crossover_date": "2026-12-02",
+            "last_updated": 1796198481.146069,
             "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2200.png",
             "name": "AFC Champions League Elite",
             "pill": "afc.champions",
@@ -17,8 +17,8 @@
             "slug": "afc-champions-league-elite-qualifying"
         },
         "afc-champions-league-two": {
-            "last_crossover_date": "2026-11-26",
-            "last_updated": 1795765532.785058,
+            "last_crossover_date": "2026-12-02",
+            "last_updated": 1796198481.534684,
             "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2243.png",
             "name": "AFC Champions League Two",
             "pill": "afc.cup",
@@ -65,8 +65,8 @@
             "slug": "argentine-lpf"
         },
         "argentine-nacional-b": {
-            "last_crossover_date": "2026-11-27",
-            "last_updated": 1795851943.975108,
+            "last_crossover_date": "2026-12-02",
+            "last_updated": 1796198482.117232,
             "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2294.png",
             "name": "Argentine Nacional B",
             "pill": "arg.2",
@@ -145,8 +145,8 @@
             "slug": "bol-1"
         },
         "bolivian-liga-profesional": {
-            "last_crossover_date": "2026-12-01",
-            "last_updated": 1796197555.106182,
+            "last_crossover_date": "2026-12-02",
+            "last_updated": 1796198485.377715,
             "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/1949.png",
             "name": "Bolivian Liga Profesional",
             "pill": "bol.1",
@@ -169,8 +169,8 @@
             "slug": "bra-2"
         },
         "brazilian-serie-a": {
-            "last_crossover_date": "2026-11-27",
-            "last_updated": 1795851944.147665,
+            "last_crossover_date": "2026-12-02",
+            "last_updated": 1796198484.089155,
             "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/85.png",
             "name": "Brazilian Serie A",
             "pill": "bra.1",
@@ -257,16 +257,16 @@
             "slug": "col-1"
         },
         "colombian-primera-a": {
-            "last_crossover_date": "2026-12-01",
-            "last_updated": 1796197554.192209,
+            "last_crossover_date": "2026-12-02",
+            "last_updated": 1796198484.539937,
             "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/1543.png",
             "name": "Colombian Primera A",
             "pill": "col.1",
             "slug": "colombian-primera-a"
         },
         "concacaf-central-american-cup": {
-            "last_crossover_date": "2026-10-29",
-            "last_updated": 1793342728.193388,
+            "last_crossover_date": "2026-12-02",
+            "last_updated": 1796198485.570441,
             "logo": "\ud83c\udf0e",
             "name": "Concacaf Central American Cup",
             "pill": "concacaf.central.american.cup",
@@ -281,8 +281,8 @@
             "slug": "concacaf-nations-league"
         },
         "concacaf-w-championship": {
-            "last_crossover_date": "2026-12-01",
-            "last_updated": 1796197528.115767,
+            "last_crossover_date": "2026-12-02",
+            "last_updated": 1796198468.124194,
             "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/18969.png",
             "name": "Concacaf W Championship",
             "pill": "concacaf.womens.championship",
@@ -305,8 +305,8 @@
             "slug": "conmebol-sudamericana"
         },
         "copa-argentina": {
-            "last_crossover_date": "2026-10-28",
-            "last_updated": 1793256359.56979,
+            "last_crossover_date": "2026-12-02",
+            "last_updated": 1796198481.730763,
             "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2320.png",
             "name": "Copa Argentina",
             "pill": "arg.copa",
@@ -321,8 +321,8 @@
             "slug": "copa-bolivia"
         },
         "copa-chile": {
-            "last_crossover_date": "2026-11-24",
-            "last_updated": 1795592737.311141,
+            "last_crossover_date": "2026-12-02",
+            "last_updated": 1796198484.14996,
             "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2331.png",
             "name": "Copa Chile",
             "pill": "chi.copa_chi",
@@ -345,8 +345,8 @@
             "slug": "copa-do-brasil"
         },
         "coppa-italia": {
-            "last_crossover_date": "2026-12-01",
-            "last_updated": 1796197527.59849,
+            "last_crossover_date": "2026-12-02",
+            "last_updated": 1796198467.719967,
             "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2192.png",
             "name": "Coppa Italia",
             "pill": "ita.coppa_italia",
@@ -401,8 +401,8 @@
             "slug": "dutch-keuken-kampioen-divisie"
         },
         "dutch-knvb-beker": {
-            "last_crossover_date": "2026-12-01",
-            "last_updated": 1796197544.536356,
+            "last_crossover_date": "2026-12-02",
+            "last_updated": 1796198479.575086,
             "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2196.png",
             "name": "Dutch KNVB Beker",
             "pill": "ned.cup",
@@ -529,8 +529,8 @@
             "slug": "english-national-league"
         },
         "english-premier-league": {
-            "last_crossover_date": "2026-12-01",
-            "last_updated": 1796197523.586303,
+            "last_crossover_date": "2026-12-02",
+            "last_updated": 1796198441.849674,
             "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
             "name": "English Premier League",
             "pill": "eng.1",
@@ -689,8 +689,8 @@
             "slug": "german-bundesliga"
         },
         "german-cup": {
-            "last_crossover_date": "2026-12-01",
-            "last_updated": 1796197527.348705,
+            "last_crossover_date": "2026-12-02",
+            "last_updated": 1796198467.523343,
             "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2061.png",
             "name": "German Cup",
             "pill": "ger.dfb_pokal",
@@ -713,16 +713,16 @@
             "slug": "greek-super-league"
         },
         "guatemalan-liga-nacional": {
-            "last_crossover_date": "2026-11-25",
-            "last_updated": 1795679129.438906,
+            "last_crossover_date": "2026-12-02",
+            "last_updated": 1796198485.98439,
             "logo": "https://flagcdn.com/w40/gt.png",
             "name": "Guatemalan Liga Nacional",
             "pill": "gua.1",
             "slug": "guatemalan-liga-nacional"
         },
         "honduran-liga-nacional": {
-            "last_crossover_date": "2026-11-05",
-            "last_updated": 1793951129.99721,
+            "last_crossover_date": "2026-12-02",
+            "last_updated": 1796198485.777379,
             "logo": "",
             "name": "Honduran Liga Nacional",
             "pill": "hon.1",
@@ -897,8 +897,8 @@
             "slug": "mex-w-1"
         },
         "mexican-liga-bbva-mx": {
-            "last_crossover_date": "2026-11-29",
-            "last_updated": 1796024727.950817,
+            "last_crossover_date": "2026-12-02",
+            "last_updated": 1796198454.463978,
             "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/22.png",
             "name": "Mexican Liga BBVA MX",
             "pill": "mex.1",
@@ -921,8 +921,8 @@
             "slug": "mexican-liga-de-expansion-mx"
         },
         "mls": {
-            "last_crossover_date": "2026-11-28",
-            "last_updated": 1795938326.21356,
+            "last_crossover_date": "2026-12-02",
+            "last_updated": 1796198454.26112,
             "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/19.png",
             "name": "MLS",
             "pill": "usa.1",
@@ -1017,8 +1017,8 @@
             "slug": "par-1"
         },
         "paraguayan-primera-division": {
-            "last_crossover_date": "2026-11-27",
-            "last_updated": 1795851945.180666,
+            "last_crossover_date": "2026-12-02",
+            "last_updated": 1796198484.743155,
             "logo": "https://flagcdn.com/w40/py.png",
             "name": "Paraguayan Primera Divisi\u00f3n",
             "pill": "par.1",
@@ -1153,8 +1153,8 @@
             "slug": "scottish-league-cup"
         },
         "scottish-premiership": {
-            "last_crossover_date": "2026-11-29",
-            "last_updated": 1796024733.038016,
+            "last_crossover_date": "2026-12-02",
+            "last_updated": 1796198480.767191,
             "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/45.png",
             "name": "Scottish Premiership",
             "pill": "sco.1",
@@ -1177,16 +1177,16 @@
             "slug": "spanish-copa-de-la-reina"
         },
         "spanish-copa-del-rey": {
-            "last_crossover_date": "2026-12-01",
-            "last_updated": 1796197526.31875,
+            "last_crossover_date": "2026-12-02",
+            "last_updated": 1796198466.736747,
             "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/80.png",
             "name": "Spanish Copa del Rey",
             "pill": "esp.copa_del_rey",
             "slug": "spanish-copa-del-rey"
         },
         "spanish-laliga": {
-            "last_crossover_date": "2026-11-30",
-            "last_updated": 1796111124.461627,
+            "last_crossover_date": "2026-12-02",
+            "last_updated": 1796198442.246072,
             "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
             "name": "Spanish LALIGA",
             "pill": "esp.1",
@@ -1457,8 +1457,8 @@
             "slug": "womens-africa-cup-of-nations"
         },
         "womens-international-friendly": {
-            "last_crossover_date": "2026-12-01",
-            "last_updated": 1796197539.37989,
+            "last_crossover_date": "2026-12-02",
+            "last_updated": 1796198478.960518,
             "logo": "\ud83c\udf0e",
             "name": "Women's International Friendly",
             "pill": "fifa.friendly.w",
@@ -2437,7 +2437,7 @@
             "slug": "alabama-women"
         },
         "alajuelense": {
-            "league": "Costa Rican Primera Division",
+            "league": "Concacaf Central American Cup",
             "name": "Alajuelense",
             "slug": "alajuelense"
         },
@@ -2627,7 +2627,7 @@
             "slug": "almere-city"
         },
         "almeria": {
-            "league": "Spanish LALIGA 2",
+            "league": "Spanish Copa del Rey",
             "name": "Almer\u00eda",
             "slug": "almeria"
         },
@@ -2667,7 +2667,7 @@
             "slug": "alverca"
         },
         "always-ready": {
-            "league": "Copa Bolivia",
+            "league": "Bolivian Liga Profesional",
             "name": "Always Ready",
             "slug": "always-ready"
         },
@@ -3841,6 +3841,11 @@
             "name": "Azerbaijan U21",
             "slug": "azerbaijan-u21"
         },
+        "azerbaijan-women": {
+            "league": "Women's International Friendly",
+            "name": "Azerbaijan Women",
+            "slug": "azerbaijan-women"
+        },
         "azsv-women": {
             "league": "Dutch KNVB Beker Vrouwen",
             "name": "AZSV Women",
@@ -4117,7 +4122,7 @@
             "slug": "bay-fc-women"
         },
         "bayer-leverkusen": {
-            "league": "German Bundesliga",
+            "league": "German Cup",
             "name": "Bayer Leverkusen",
             "slug": "bayer-leverkusen"
         },
@@ -4642,7 +4647,7 @@
             "slug": "bob-jones-women"
         },
         "boca-juniors": {
-            "league": "Argentine Liga Profesional de F\u00fatbol",
+            "league": "Copa Argentina",
             "name": "Boca Juniors",
             "slug": "boca-juniors"
         },
@@ -4692,7 +4697,7 @@
             "slug": "boldmere-st-michaels-women"
         },
         "bolivar": {
-            "league": "Copa Bolivia",
+            "league": "Bolivian Liga Profesional",
             "name": "Bol\u00edvar",
             "slug": "bolivar"
         },
@@ -4767,7 +4772,7 @@
             "slug": "boro-rangers"
         },
         "borussia-dortmund": {
-            "league": "German Bundesliga",
+            "league": "German Cup",
             "name": "Borussia Dortmund",
             "slug": "borussia-dortmund"
         },
@@ -5517,7 +5522,7 @@
             "slug": "cacahuatique"
         },
         "cadiz": {
-            "league": "Spanish LALIGA 2",
+            "league": "Spanish Copa del Rey",
             "name": "C\u00e1diz",
             "slug": "cadiz"
         },
@@ -5907,7 +5912,7 @@
             "slug": "carshalton-athletic"
         },
         "cartagines": {
-            "league": "Costa Rican Primera Division",
+            "league": "Concacaf Central American Cup",
             "name": "Cartagin\u00e9s",
             "slug": "cartagines"
         },
@@ -5922,7 +5927,7 @@
             "slug": "castanet"
         },
         "castellon": {
-            "league": "Spanish LALIGA 2",
+            "league": "Spanish Copa del Rey",
             "name": "Castell\u00f3n",
             "slug": "castellon"
         },
@@ -6132,7 +6137,7 @@
             "slug": "cd-revilla"
         },
         "cd-sabadell": {
-            "league": "Spanish LALIGA 2",
+            "league": "Spanish Copa del Rey",
             "name": "CD Sabadell",
             "slug": "cd-sabadell"
         },
@@ -6202,7 +6207,7 @@
             "slug": "celoricense"
         },
         "celta-vigo": {
-            "league": "Spanish LALIGA",
+            "league": "Spanish Copa del Rey",
             "name": "Celta Vigo",
             "slug": "celta-vigo"
         },
@@ -6362,7 +6367,7 @@
             "slug": "cesena"
         },
         "ceuta": {
-            "league": "Spanish LALIGA 2",
+            "league": "Spanish Copa del Rey",
             "name": "Ceuta",
             "slug": "ceuta"
         },
@@ -7307,7 +7312,7 @@
             "slug": "comerciantes-unidos"
         },
         "como": {
-            "league": "Italian Serie A",
+            "league": "Coppa Italia",
             "name": "Como",
             "slug": "como"
         },
@@ -7627,7 +7632,7 @@
             "slug": "creighton-women"
         },
         "cremonese": {
-            "league": "Italian Serie B",
+            "league": "Coppa Italia",
             "name": "Cremonese",
             "slug": "cremonese"
         },
@@ -8292,7 +8297,7 @@
             "slug": "deportes-tolima"
         },
         "deportivo": {
-            "league": "Spanish LALIGA",
+            "league": "Spanish Copa del Rey",
             "name": "Deportivo",
             "slug": "deportivo"
         },
@@ -9227,7 +9232,7 @@
             "slug": "egypt-women"
         },
         "eibar": {
-            "league": "Spanish LALIGA 2",
+            "league": "Spanish Copa del Rey",
             "name": "Eibar",
             "slug": "eibar"
         },
@@ -9242,7 +9247,7 @@
             "slug": "eibar-women"
         },
         "eintracht-frankfurt": {
-            "league": "German Bundesliga",
+            "league": "German Cup",
             "name": "Eintracht Frankfurt",
             "slug": "eintracht-frankfurt"
         },
@@ -9297,7 +9302,7 @@
             "slug": "elche-ii"
         },
         "eldense": {
-            "league": "Spanish LALIGA 2",
+            "league": "Spanish Copa del Rey",
             "name": "Eldense",
             "slug": "eldense"
         },
@@ -9872,7 +9877,7 @@
             "slug": "fc-atert-bissen"
         },
         "fc-augsburg": {
-            "league": "German Bundesliga",
+            "league": "German Cup",
             "name": "FC Augsburg",
             "slug": "fc-augsburg"
         },
@@ -9972,7 +9977,7 @@
             "slug": "fc-dordrecht"
         },
         "fc-eindhoven": {
-            "league": "Dutch Keuken Kampioen Divisie",
+            "league": "Dutch KNVB Beker",
             "name": "FC Eindhoven",
             "slug": "fc-eindhoven"
         },
@@ -10262,7 +10267,7 @@
             "slug": "fc-tulsa"
         },
         "fc-twente": {
-            "league": "Dutch Eredivisie",
+            "league": "Dutch KNVB Beker",
             "name": "FC Twente",
             "slug": "fc-twente"
         },
@@ -10797,7 +10802,7 @@
             "slug": "fortuna-hjorring-women"
         },
         "fortuna-sittard": {
-            "league": "Dutch Eredivisie",
+            "league": "Dutch KNVB Beker",
             "name": "Fortuna Sittard",
             "slug": "fortuna-sittard"
         },
@@ -11547,7 +11552,7 @@
             "slug": "grambling-women"
         },
         "granada": {
-            "league": "Spanish LALIGA 2",
+            "league": "Spanish Copa del Rey",
             "name": "Granada",
             "slug": "granada"
         },
@@ -12302,7 +12307,7 @@
             "slug": "heegan"
         },
         "heerenveen": {
-            "league": "Dutch Eredivisie",
+            "league": "Dutch KNVB Beker",
             "name": "Heerenveen",
             "slug": "heerenveen"
         },
@@ -13287,7 +13292,7 @@
             "slug": "israel-u21"
         },
         "israel-women": {
-            "league": "FIFA Women's World Cup Qualifying - UEFA",
+            "league": "Women's International Friendly",
             "name": "Israel Women",
             "slug": "israel-women"
         },
@@ -13687,7 +13692,7 @@
             "slug": "kairat-almaty"
         },
         "kaiserslautern": {
-            "league": "German 2. Bundesliga",
+            "league": "German Cup",
             "name": "Kaiserslautern",
             "slug": "kaiserslautern"
         },
@@ -14617,7 +14622,7 @@
             "slug": "leek-town-fc"
         },
         "leganes": {
-            "league": "Spanish LALIGA 2",
+            "league": "Spanish Copa del Rey",
             "name": "Legan\u00e9s",
             "slug": "leganes"
         },
@@ -15607,7 +15612,7 @@
             "slug": "mali-women"
         },
         "mallorca": {
-            "league": "Spanish LALIGA 2",
+            "league": "Spanish Copa del Rey",
             "name": "Mallorca",
             "slug": "mallorca"
         },
@@ -16967,7 +16972,7 @@
             "slug": "nacional-asuncion"
         },
         "nacional-potosi": {
-            "league": "Copa Bolivia",
+            "league": "Bolivian Liga Profesional",
             "name": "Nacional Potos\u00ed",
             "slug": "nacional-potosi"
         },
@@ -18542,7 +18547,7 @@
             "slug": "orgryte-is"
         },
         "oriente-petrolero": {
-            "league": "Copa Bolivia",
+            "league": "Bolivian Liga Profesional",
             "name": "Oriente Petrolero",
             "slug": "oriente-petrolero"
         },
@@ -18777,7 +18782,7 @@
             "slug": "palestino"
         },
         "palmeiras": {
-            "league": "CONMEBOL Libertadores",
+            "league": "Brazilian Serie A",
             "name": "Palmeiras",
             "slug": "palmeiras"
         },
@@ -19257,7 +19262,7 @@
             "slug": "plabennec"
         },
         "platense": {
-            "league": "Argentine Liga Profesional de F\u00fatbol",
+            "league": "Copa Argentina",
             "name": "Platense",
             "slug": "platense"
         },
@@ -20207,7 +20212,7 @@
             "slug": "rayon-sport"
         },
         "rb-leipzig": {
-            "league": "German Bundesliga",
+            "league": "German Cup",
             "name": "RB Leipzig",
             "slug": "rb-leipzig"
         },
@@ -20412,7 +20417,7 @@
             "slug": "real-union-tenerife"
         },
         "real-valladolid": {
-            "league": "Spanish LALIGA 2",
+            "league": "Spanish Copa del Rey",
             "name": "Real Valladolid",
             "slug": "real-valladolid"
         },
@@ -21847,7 +21852,7 @@
             "slug": "sc-farense"
         },
         "sc-freiburg": {
-            "league": "German Bundesliga",
+            "league": "German Cup",
             "name": "SC Freiburg",
             "slug": "sc-freiburg"
         },
@@ -23282,7 +23287,7 @@
             "slug": "sporting-de-huelva"
         },
         "sporting-gijon": {
-            "league": "Spanish LALIGA 2",
+            "league": "Spanish Copa del Rey",
             "name": "Sporting Gij\u00f3n",
             "slug": "sporting-gijon"
         },
@@ -24402,7 +24407,7 @@
             "slug": "temple-women"
         },
         "tenerife": {
-            "league": "Spanish LALIGA 2",
+            "league": "Spanish Copa del Rey",
             "name": "Tenerife",
             "slug": "tenerife"
         },
@@ -24607,7 +24612,7 @@
             "slug": "the-panthers-fc"
         },
         "the-strongest": {
-            "league": "Copa Bolivia",
+            "league": "Bolivian Liga Profesional",
             "name": "The Strongest",
             "slug": "the-strongest"
         },
@@ -26412,7 +26417,7 @@
             "slug": "vfb-stuttgart-ii"
         },
         "vfl-bochum": {
-            "league": "German 2. Bundesliga",
+            "league": "German Cup",
             "name": "VfL Bochum",
             "slug": "vfl-bochum"
         },
@@ -26552,7 +26557,7 @@
             "slug": "villanova-women"
         },
         "villarreal": {
-            "league": "Spanish LALIGA",
+            "league": "Spanish Copa del Rey",
             "name": "Villarreal",
             "slug": "villarreal"
         },
