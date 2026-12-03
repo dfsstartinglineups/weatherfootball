@@ -1009,6 +1009,16 @@
         "roof": "Open",
         "surface": "Grass"
     },
+    "10354": {
+        "city": "Zaragoza",
+        "country": "Spain",
+        "id": "10354",
+        "lat": 41.65606,
+        "lon": -0.87734,
+        "name": "Ibercaja Estadio",
+        "roof": "Open",
+        "surface": "Grass"
+    },
     "10356": {
         "city": "Amsterdam",
         "country": "Netherlands",
@@ -12066,6 +12076,16 @@
         "lat": 51.86568,
         "lon": -2.2431,
         "name": "KMM Energy Stadium",
+        "roof": "Open",
+        "surface": "Grass"
+    },
+    "11889": {
+        "city": "Jiangsu",
+        "country": "China PR",
+        "id": "11889",
+        "lat": 27.52731,
+        "lon": 120.47258,
+        "name": "Kunshan Olympic Sports Center",
         "roof": "Open",
         "surface": "Grass"
     },
@@ -23289,6 +23309,16 @@
         "roof": "Open",
         "surface": "Grass"
     },
+    "8386": {
+        "city": "Varberg",
+        "country": "Sweden",
+        "id": "8386",
+        "lat": 57.10557,
+        "lon": 12.25078,
+        "name": "Paskbergsvallen",
+        "roof": "Open",
+        "surface": "Grass"
+    },
     "8390": {
         "city": "Louisville, Kentucky",
         "country": "USA",
@@ -23596,6 +23626,16 @@
         "lat": 43.17304,
         "lon": -2.30072,
         "name": "Txerloia",
+        "roof": "Open",
+        "surface": "Grass"
+    },
+    "8567": {
+        "city": "Logro\u00f1o",
+        "country": "Spain",
+        "id": "8567",
+        "lat": 42.46615,
+        "lon": -2.45115,
+        "name": "Estadio La Isla",
         "roof": "Open",
         "surface": "Grass"
     },
