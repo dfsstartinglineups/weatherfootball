@@ -12629,6 +12629,16 @@
         "roof": "Open",
         "surface": "Grass"
     },
+    "11945": {
+        "city": "Taranto",
+        "country": "Italy",
+        "id": "11945",
+        "lat": 40.46438,
+        "lon": 17.24707,
+        "name": "Stadio Comunale Erasmo Iacovone",
+        "roof": "Open",
+        "surface": "Grass"
+    },
     "11946": {
         "city": "Saint-Philbert-de-Grand-Lieu",
         "country": "France",
@@ -13316,6 +13326,16 @@
         "lat": -6.21462,
         "lon": 106.84513,
         "name": "Supersoccer Arena",
+        "roof": "Open",
+        "surface": "Grass"
+    },
+    "12039": {
+        "city": "Delft",
+        "country": "Netherlands",
+        "id": "12039",
+        "lat": 52.00667,
+        "lon": 4.35556,
+        "name": "Sportpark Brasserskade",
         "roof": "Open",
         "surface": "Grass"
     },
@@ -25376,6 +25396,16 @@
         "lat": 41.07639,
         "lon": 19.66528,
         "name": "Arena Egnatia",
+        "roof": "Open",
+        "surface": "Grass"
+    },
+    "9594": {
+        "city": "Vantaa",
+        "country": "Finland",
+        "id": "9594",
+        "lat": 60.29414,
+        "lon": 25.04099,
+        "name": "Myyrmaen Jalkapallostadion",
         "roof": "Open",
         "surface": "Grass"
     },
