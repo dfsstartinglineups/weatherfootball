@@ -12729,6 +12729,16 @@
         "roof": "Open",
         "surface": "Grass"
     },
+    "11959": {
+        "city": "Oita",
+        "country": "Japan",
+        "id": "11959",
+        "lat": 33.23333,
+        "lon": 131.6,
+        "name": "Oita Sports Club",
+        "roof": "Open",
+        "surface": "Grass"
+    },
     "11960": {
         "city": "Dresden",
         "country": "Germany",
@@ -14366,6 +14376,16 @@
         "lat": 50.85045,
         "lon": 4.34878,
         "name": "Lotto Park",
+        "roof": "Open",
+        "surface": "Grass"
+    },
+    "1819": {
+        "city": "Talca",
+        "country": "Chile",
+        "id": "1819",
+        "lat": -35.4232,
+        "lon": -71.64974,
+        "name": "Estadio Fiscal",
         "roof": "Open",
         "surface": "Grass"
     },
@@ -18499,6 +18519,16 @@
         "roof": "Open",
         "surface": "Grass"
     },
+    "5189": {
+        "city": "Bras\u00edlia",
+        "country": "Brazil",
+        "id": "5189",
+        "lat": -15.77972,
+        "lon": -47.92972,
+        "name": "Arena BRB Man\u00e9 Garrincha",
+        "roof": "Open",
+        "surface": "Grass"
+    },
     "5210": {
         "city": "Lima",
         "country": "Peru",
@@ -22116,6 +22146,16 @@
         "lat": 52.645,
         "lon": 6.21111,
         "name": "Sportpark Het Noorderslag",
+        "roof": "Open",
+        "surface": "Grass"
+    },
+    "7474": {
+        "city": "Toyota Stadium",
+        "country": "USA",
+        "id": "7474",
+        "lat": 38.67351,
+        "lon": 29.4058,
+        "name": "Toyota Stadium",
         "roof": "Open",
         "surface": "Grass"
     },
@@ -30235,6 +30275,16 @@
         "id": "kolding-fc",
         "lat": 0.0,
         "lon": 0.0,
+        "name": "Venue Unlisted",
+        "roof": "Open",
+        "surface": "Grass"
+    },
+    "kongsvinger": {
+        "city": "",
+        "country": "",
+        "id": "kongsvinger",
+        "lat": 60.19049,
+        "lon": 11.99772,
         "name": "Venue Unlisted",
         "roof": "Open",
         "surface": "Grass"
