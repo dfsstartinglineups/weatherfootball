@@ -1,8 +1,8 @@
 {
     "leagues": {
         "afc-champions-league-elite": {
-            "last_crossover_date": "2026-12-07",
-            "last_updated": 1796715930.858846,
+            "last_crossover_date": "2026-12-08",
+            "last_updated": 1796716840.184378,
             "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2200.png",
             "name": "AFC Champions League Elite",
             "pill": "afc.champions",
@@ -17,8 +17,8 @@
             "slug": "afc-champions-league-elite-qualifying"
         },
         "afc-champions-league-two": {
-            "last_crossover_date": "2026-12-03",
-            "last_updated": 1796370330.767738,
+            "last_crossover_date": "2026-12-08",
+            "last_updated": 1796716840.618329,
             "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2243.png",
             "name": "AFC Champions League Two",
             "pill": "afc.cup",
@@ -257,8 +257,8 @@
             "slug": "col-1"
         },
         "colombian-primera-a": {
-            "last_crossover_date": "2026-12-06",
-            "last_updated": 1796629550.70792,
+            "last_crossover_date": "2026-12-08",
+            "last_updated": 1796716846.693986,
             "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/1543.png",
             "name": "Colombian Primera A",
             "pill": "col.1",
@@ -393,8 +393,8 @@
             "slug": "dutch-johan-cruyff-shield"
         },
         "dutch-keuken-kampioen-divisie": {
-            "last_crossover_date": "2026-12-07",
-            "last_updated": 1796715933.028575,
+            "last_crossover_date": "2026-12-08",
+            "last_updated": 1796716846.248013,
             "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/105.png",
             "name": "Dutch Keuken Kampioen Divisie",
             "pill": "ned.2",
@@ -465,8 +465,8 @@
             "slug": "english-carabao-cup"
         },
         "english-efl-trophy": {
-            "last_crossover_date": "2026-11-25",
-            "last_updated": 1795679127.287436,
+            "last_crossover_date": "2026-12-08",
+            "last_updated": 1796716844.194233,
             "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/42.png",
             "name": "English EFL Trophy",
             "pill": "eng.trophy",
@@ -497,8 +497,8 @@
             "slug": "english-fa-cup-qualifying"
         },
         "english-league-championship": {
-            "last_crossover_date": "2026-12-06",
-            "last_updated": 1796629540.376381,
+            "last_crossover_date": "2026-12-08",
+            "last_updated": 1796716838.883155,
             "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/24.png",
             "name": "English League Championship",
             "pill": "eng.2",
@@ -521,8 +521,8 @@
             "slug": "english-league-two"
         },
         "english-national-league": {
-            "last_crossover_date": "2026-12-04",
-            "last_updated": 1796456725.322474,
+            "last_crossover_date": "2026-12-08",
+            "last_updated": 1796716846.027734,
             "logo": "https://flagcdn.com/w40/gb-eng.png",
             "name": "English National League",
             "pill": "eng.5",
@@ -737,8 +737,8 @@
             "slug": "ind-1"
         },
         "indian-football-league": {
-            "last_crossover_date": "2026-12-07",
-            "last_updated": 1796715934.010198,
+            "last_crossover_date": "2026-12-08",
+            "last_updated": 1796716847.409828,
             "logo": "https://flagcdn.com/w40/in.png",
             "name": "Indian Football League",
             "pill": "ind.2",
@@ -785,8 +785,8 @@
             "slug": "italian-serie-a"
         },
         "italian-serie-b": {
-            "last_crossover_date": "2026-12-06",
-            "last_updated": 1796629544.598771,
+            "last_crossover_date": "2026-12-08",
+            "last_updated": 1796716841.748632,
             "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/99.png",
             "name": "Italian Serie B",
             "pill": "ita.2",
@@ -1033,8 +1033,8 @@
             "slug": "per-1"
         },
         "peruvian-liga-1": {
-            "last_crossover_date": "2026-12-04",
-            "last_updated": 1796456726.488227,
+            "last_crossover_date": "2026-12-08",
+            "last_updated": 1796716846.920717,
             "logo": "https://flagcdn.com/w40/pe.png",
             "name": "Peruvian Liga 1",
             "pill": "per.1",
@@ -1161,8 +1161,8 @@
             "slug": "scottish-premiership"
         },
         "south-african-premiership": {
-            "last_crossover_date": "2026-12-04",
-            "last_updated": 1796456727.757742,
+            "last_crossover_date": "2026-12-08",
+            "last_updated": 1796716853.397168,
             "logo": "\ud83c\udf0d",
             "name": "South African Premiership",
             "pill": "rsa.1",
@@ -1201,8 +1201,8 @@
             "slug": "spanish-laliga-2"
         },
         "spanish-liga-f": {
-            "last_crossover_date": "2026-11-23",
-            "last_updated": 1795506330.354818,
+            "last_crossover_date": "2026-12-08",
+            "last_updated": 1796716839.755247,
             "logo": "https://flagcdn.com/w40/es.png",
             "name": "Spanish Liga F",
             "pill": "esp.w.1",
@@ -1289,8 +1289,8 @@
             "slug": "uecl-qualifying"
         },
         "uefa-champions-league": {
-            "last_crossover_date": "2026-11-25",
-            "last_updated": 1795679124.003051,
+            "last_crossover_date": "2026-12-08",
+            "last_updated": 1796716837.156193,
             "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
             "name": "UEFA Champions League",
             "pill": "uefa.champions",
@@ -1650,7 +1650,7 @@
             "slug": "acassuso"
         },
         "accrington-stanley": {
-            "league": "English League Two",
+            "league": "English EFL Trophy",
             "name": "Accrington Stanley",
             "slug": "accrington-stanley"
         },
@@ -1795,7 +1795,7 @@
             "slug": "ae-prat"
         },
         "aek-athens": {
-            "league": "Greek Super League",
+            "league": "UEFA Champions League",
             "name": "AEK Athens",
             "slug": "aek-athens"
         },
@@ -2110,7 +2110,7 @@
             "slug": "al-adalah"
         },
         "al-ahli": {
-            "league": "Saudi Pro League",
+            "league": "AFC Champions League Elite",
             "name": "Al Ahli",
             "slug": "al-ahli"
         },
@@ -2290,7 +2290,7 @@
             "slug": "al-najma"
         },
         "al-nassr": {
-            "league": "Saudi Pro League",
+            "league": "AFC Champions League Elite",
             "name": "Al Nassr",
             "slug": "al-nassr"
         },
@@ -3235,7 +3235,7 @@
             "slug": "as-psi"
         },
         "as-roma": {
-            "league": "Italian Serie A",
+            "league": "UEFA Champions League",
             "name": "AS Roma",
             "slug": "as-roma"
         },
@@ -3370,7 +3370,7 @@
             "slug": "asteras-tripoli"
         },
         "aston-villa": {
-            "league": "English Premier League",
+            "league": "UEFA Champions League",
             "name": "Aston Villa",
             "slug": "aston-villa"
         },
@@ -4005,7 +4005,7 @@
             "slug": "barbados"
         },
         "barcelona": {
-            "league": "Spanish LALIGA",
+            "league": "UEFA Champions League",
             "name": "Barcelona",
             "slug": "barcelona"
         },
@@ -4140,7 +4140,7 @@
             "slug": "bayer-leverkusen"
         },
         "bayern-munich": {
-            "league": "German Bundesliga",
+            "league": "UEFA Champions League",
             "name": "Bayern Munich",
             "slug": "bayern-munich"
         },
@@ -4990,7 +4990,7 @@
             "slug": "bracknell-town"
         },
         "bradford-city": {
-            "league": "English FA Cup",
+            "league": "English EFL Trophy",
             "name": "Bradford City",
             "slug": "bradford-city"
         },
@@ -5740,7 +5740,7 @@
             "slug": "cambridge-city"
         },
         "cambridge-united": {
-            "league": "English League One",
+            "league": "English EFL Trophy",
             "name": "Cambridge United",
             "slug": "cambridge-united"
         },
@@ -5885,7 +5885,7 @@
             "slug": "carlisle-city-fc"
         },
         "carlisle-united": {
-            "league": "English FA Cup",
+            "league": "English National League",
             "name": "Carlisle United",
             "slug": "carlisle-united"
         },
@@ -6700,7 +6700,7 @@
             "slug": "chester-le-street-town-women"
         },
         "chesterfield": {
-            "league": "English FA Cup",
+            "league": "English EFL Trophy",
             "name": "Chesterfield",
             "slug": "chesterfield"
         },
@@ -7020,7 +7020,7 @@
             "slug": "club-atletico-morelia"
         },
         "club-brugge": {
-            "league": "Belgian Pro League",
+            "league": "UEFA Champions League",
             "name": "Club Brugge",
             "slug": "club-brugge"
         },
@@ -8630,7 +8630,7 @@
             "slug": "don-benito"
         },
         "doncaster-rovers": {
-            "league": "English League One",
+            "league": "English EFL Trophy",
             "name": "Doncaster Rovers",
             "slug": "doncaster-rovers"
         },
@@ -8925,7 +8925,7 @@
             "slug": "durango"
         },
         "durban-city": {
-            "league": "CAF Confederation Cup",
+            "league": "South African Premiership",
             "name": "Durban City",
             "slug": "durban-city"
         },
@@ -8985,7 +8985,7 @@
             "slug": "easington-sports"
         },
         "east-bengal-fc": {
-            "league": "Indian Super League",
+            "league": "AFC Champions League Two",
             "name": "East Bengal FC",
             "slug": "east-bengal-fc"
         },
@@ -9695,7 +9695,7 @@
             "slug": "excursionistas"
         },
         "exeter-city": {
-            "league": "English FA Cup",
+            "league": "English EFL Trophy",
             "name": "Exeter City",
             "slug": "exeter-city"
         },
@@ -10415,7 +10415,7 @@
             "slug": "ferro-carril-oeste"
         },
         "feyenoord-rotterdam": {
-            "league": "Dutch Eredivisie",
+            "league": "UEFA Champions League",
             "name": "Feyenoord Rotterdam",
             "slug": "feyenoord-rotterdam"
         },
@@ -11020,7 +11020,7 @@
             "slug": "gala-fairydean"
         },
         "galatasaray": {
-            "league": "Turkish Super Lig",
+            "league": "UEFA Champions League",
             "name": "Galatasaray",
             "slug": "galatasaray"
         },
@@ -11330,7 +11330,7 @@
             "slug": "gil-vicente"
         },
         "gillingham": {
-            "league": "English League Two",
+            "league": "English EFL Trophy",
             "name": "Gillingham",
             "slug": "gillingham"
         },
@@ -12750,7 +12750,7 @@
             "slug": "hucknall-town"
         },
         "huddersfield-town": {
-            "league": "English League One",
+            "league": "English EFL Trophy",
             "name": "Huddersfield Town",
             "slug": "huddersfield-town"
         },
@@ -14010,7 +14010,7 @@
             "slug": "ki-klaksvik"
         },
         "kidderminster-harriers": {
-            "league": "English FA Cup",
+            "league": "English National League",
             "name": "Kidderminster Harriers",
             "slug": "kidderminster-harriers"
         },
@@ -15705,7 +15705,7 @@
             "slug": "manchester"
         },
         "manchester-city": {
-            "league": "English Premier League",
+            "league": "UEFA Champions League",
             "name": "Manchester City",
             "slug": "manchester-city"
         },
@@ -15720,7 +15720,7 @@
             "slug": "manchester-city-women"
         },
         "manchester-united": {
-            "league": "English Premier League",
+            "league": "UEFA Champions League",
             "name": "Manchester United",
             "slug": "manchester-united"
         },
@@ -16375,7 +16375,7 @@
             "slug": "millwall-women"
         },
         "milton-keynes-dons": {
-            "league": "English FA Cup",
+            "league": "English EFL Trophy",
             "name": "Milton Keynes Dons",
             "slug": "milton-keynes-dons"
         },
@@ -17055,7 +17055,7 @@
             "slug": "nantwich-town-women"
         },
         "napoli": {
-            "league": "Italian Serie A",
+            "league": "UEFA Champions League",
             "name": "Napoli",
             "slug": "napoli"
         },
@@ -18330,7 +18330,7 @@
             "slug": "old-dominion-women"
         },
         "oldham-athletic": {
-            "league": "English FA Cup",
+            "league": "English EFL Trophy",
             "name": "Oldham Athletic",
             "slug": "oldham-athletic"
         },
@@ -18685,7 +18685,7 @@
             "slug": "oxford-city"
         },
         "oxford-united": {
-            "league": "English League One",
+            "league": "English EFL Trophy",
             "name": "Oxford United",
             "slug": "oxford-united"
         },
@@ -18910,7 +18910,7 @@
             "slug": "paris-fc-women"
         },
         "paris-saint-germain": {
-            "league": "French Ligue 1",
+            "league": "UEFA Champions League",
             "name": "Paris Saint-Germain",
             "slug": "paris-saint-germain"
         },
@@ -19450,7 +19450,7 @@
             "slug": "port-fc"
         },
         "port-vale": {
-            "league": "English FA Cup",
+            "league": "English EFL Trophy",
             "name": "Port Vale",
             "slug": "port-vale"
         },
@@ -20240,7 +20240,7 @@
             "slug": "rayon-sport"
         },
         "rb-leipzig": {
-            "league": "German Bundesliga",
+            "league": "UEFA Champions League",
             "name": "RB Leipzig",
             "slug": "rb-leipzig"
         },
@@ -23290,7 +23290,7 @@
             "slug": "sporting-club-inkberrow"
         },
         "sporting-cp": {
-            "league": "Portuguese Primeira Liga",
+            "league": "UEFA Champions League",
             "name": "Sporting CP",
             "slug": "sporting-cp"
         },
@@ -23800,7 +23800,7 @@
             "slug": "stetson-women"
         },
         "stevenage": {
-            "league": "English FA Cup",
+            "league": "English EFL Trophy",
             "name": "Stevenage",
             "slug": "stevenage"
         },
@@ -23825,7 +23825,7 @@
             "slug": "stjarnan"
         },
         "stockport-county": {
-            "league": "English FA Cup",
+            "league": "English EFL Trophy",
             "name": "Stockport County",
             "slug": "stockport-county"
         },
@@ -26525,7 +26525,7 @@
             "slug": "viettel"
         },
         "viking-fk": {
-            "league": "Norwegian Eliteserien",
+            "league": "UEFA Champions League",
             "name": "Viking FK",
             "slug": "viking-fk"
         },
@@ -26605,7 +26605,7 @@
             "slug": "villanova-women"
         },
         "villarreal": {
-            "league": "Spanish LALIGA",
+            "league": "UEFA Champions League",
             "name": "Villarreal",
             "slug": "villarreal"
         },
@@ -27395,7 +27395,7 @@
             "slug": "wieczysta-krakow"
         },
         "wigan-athletic": {
-            "league": "English FA Cup",
+            "league": "English EFL Trophy",
             "name": "Wigan Athletic",
             "slug": "wigan-athletic"
         },
