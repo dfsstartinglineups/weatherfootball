@@ -321,8 +321,8 @@
             "slug": "copa-bolivia"
         },
         "copa-chile": {
-            "last_crossover_date": "2026-12-03",
-            "last_updated": 1796370331.430076,
+            "last_crossover_date": "2026-12-10",
+            "last_updated": 1796889643.940162,
             "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2331.png",
             "name": "Copa Chile",
             "pill": "chi.copa_chi",
@@ -353,8 +353,8 @@
             "slug": "coppa-italia"
         },
         "costa-rican-primera-division": {
-            "last_crossover_date": "2026-12-09",
-            "last_updated": 1796888728.347871,
+            "last_crossover_date": "2026-12-10",
+            "last_updated": 1796889644.57545,
             "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2245.png",
             "name": "Costa Rican Primera Division",
             "pill": "crc.1",
@@ -505,8 +505,8 @@
             "slug": "english-league-championship"
         },
         "english-league-one": {
-            "last_crossover_date": "2026-12-01",
-            "last_updated": 1796197550.527228,
+            "last_crossover_date": "2026-12-10",
+            "last_updated": 1796889643.492951,
             "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/25.png",
             "name": "English League One",
             "pill": "eng.3",
@@ -601,8 +601,8 @@
             "slug": "fifa-under-17-womens-world-cup"
         },
         "fifa-under-17-world-cup": {
-            "last_crossover_date": "2026-12-07",
-            "last_updated": 1796715932.354681,
+            "last_crossover_date": "2026-12-10",
+            "last_updated": 1796889643.436498,
             "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2288.png",
             "name": "FIFA Under-17 World Cup",
             "pill": "fifa.world.u17",
@@ -713,16 +713,16 @@
             "slug": "greek-super-league"
         },
         "guatemalan-liga-nacional": {
-            "last_crossover_date": "2026-12-09",
-            "last_updated": 1796888728.484163,
+            "last_crossover_date": "2026-12-10",
+            "last_updated": 1796889644.785825,
             "logo": "https://flagcdn.com/w40/gt.png",
             "name": "Guatemalan Liga Nacional",
             "pill": "gua.1",
             "slug": "guatemalan-liga-nacional"
         },
         "honduran-liga-nacional": {
-            "last_crossover_date": "2026-12-09",
-            "last_updated": 1796888728.209842,
+            "last_crossover_date": "2026-12-10",
+            "last_updated": 1796889644.363835,
             "logo": "",
             "name": "Honduran Liga Nacional",
             "pill": "hon.1",
@@ -753,8 +753,8 @@
             "slug": "indian-i-league"
         },
         "indian-super-league": {
-            "last_crossover_date": "2026-12-09",
-            "last_updated": 1796888728.812561,
+            "last_crossover_date": "2026-12-10",
+            "last_updated": 1796889650.68697,
             "logo": "https://flagcdn.com/w40/in.png",
             "name": "Indian Super League",
             "pill": "ind.1",
@@ -897,8 +897,8 @@
             "slug": "mex-w-1"
         },
         "mexican-liga-bbva-mx": {
-            "last_crossover_date": "2026-12-06",
-            "last_updated": 1796629538.205898,
+            "last_crossover_date": "2026-12-10",
+            "last_updated": 1796889642.408787,
             "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/22.png",
             "name": "Mexican Liga BBVA MX",
             "pill": "mex.1",
@@ -937,8 +937,8 @@
             "slug": "ncaa-mens-soccer"
         },
         "ncaa-womens-soccer": {
-            "last_crossover_date": "2026-11-30",
-            "last_updated": 1796111128.880413,
+            "last_crossover_date": "2026-12-10",
+            "last_updated": 1796889656.081976,
             "logo": "",
             "name": "NCAA Women's Soccer",
             "pill": "usa.ncaa.w.1",
@@ -1105,8 +1105,8 @@
             "slug": "saudi-kings-cup"
         },
         "saudi-pro-league": {
-            "last_crossover_date": "2026-12-07",
-            "last_updated": 1796715929.197429,
+            "last_crossover_date": "2026-12-10",
+            "last_updated": 1796889643.021337,
             "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2488.png",
             "name": "Saudi Pro League",
             "pill": "ksa.1",
@@ -1305,8 +1305,8 @@
             "slug": "uefa-champions-league-qualifying"
         },
         "uefa-conference-league": {
-            "last_crossover_date": "2026-11-26",
-            "last_updated": 1795765531.268393,
+            "last_crossover_date": "2026-12-10",
+            "last_updated": 1796889642.20451,
             "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png",
             "name": "UEFA Conference League",
             "pill": "uefa.europa.conf",
@@ -1321,8 +1321,8 @@
             "slug": "uefa-conference-league-qualifying"
         },
         "uefa-europa-league": {
-            "last_crossover_date": "2026-11-26",
-            "last_updated": 1795765528.864767,
+            "last_crossover_date": "2026-12-10",
+            "last_updated": 1796889638.105836,
             "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
             "name": "UEFA Europa League",
             "pill": "uefa.europa",
@@ -1620,7 +1620,7 @@
             "slug": "ac-leon-monzana-e-brianza"
         },
         "ac-milan": {
-            "league": "Italian Serie A",
+            "league": "UEFA Europa League",
             "name": "AC Milan",
             "slug": "ac-milan"
         },
@@ -1835,7 +1835,7 @@
             "slug": "afc-34"
         },
         "afc-bournemouth": {
-            "league": "English Premier League",
+            "league": "UEFA Europa League",
             "name": "AFC Bournemouth",
             "slug": "afc-bournemouth"
         },
@@ -1960,7 +1960,7 @@
             "slug": "african-stars"
         },
         "agf": {
-            "league": "Danish Superliga",
+            "league": "UEFA Conference League",
             "name": "AGF",
             "slug": "agf"
         },
@@ -2050,7 +2050,7 @@
             "slug": "ajax-amateurs"
         },
         "ajax-amsterdam": {
-            "league": "Dutch Eredivisie",
+            "league": "UEFA Conference League",
             "name": "Ajax Amsterdam",
             "slug": "ajax-amsterdam"
         },
@@ -2775,7 +2775,7 @@
             "slug": "anca"
         },
         "anderlecht": {
-            "league": "Belgian Pro League",
+            "league": "UEFA Europa League",
             "name": "Anderlecht",
             "slug": "anderlecht"
         },
@@ -3215,7 +3215,7 @@
             "slug": "as-mangasport"
         },
         "as-monaco": {
-            "league": "French Ligue 1",
+            "league": "UEFA Conference League",
             "name": "AS Monaco",
             "slug": "as-monaco"
         },
@@ -3385,7 +3385,7 @@
             "slug": "aston-villa-women"
         },
         "atalanta": {
-            "league": "Italian Serie A",
+            "league": "UEFA Conference League",
             "name": "Atalanta",
             "slug": "atalanta"
         },
@@ -3830,7 +3830,7 @@
             "slug": "ayutthaya-united"
         },
         "az-alkmaar": {
-            "league": "Dutch Eredivisie",
+            "league": "UEFA Europa League",
             "name": "AZ Alkmaar",
             "slug": "az-alkmaar"
         },
@@ -4135,7 +4135,7 @@
             "slug": "bay-fc-women"
         },
         "bayer-leverkusen": {
-            "league": "German Bundesliga",
+            "league": "UEFA Europa League",
             "name": "Bayer Leverkusen",
             "slug": "bayer-leverkusen"
         },
@@ -4380,7 +4380,7 @@
             "slug": "benevento"
         },
         "benfica": {
-            "league": "Portuguese Primeira Liga",
+            "league": "UEFA Europa League",
             "name": "Benfica",
             "slug": "benfica"
         },
@@ -4440,7 +4440,7 @@
             "slug": "berwick-rangers"
         },
         "besiktas": {
-            "league": "Turkish Super Lig",
+            "league": "UEFA Europa League",
             "name": "Besiktas",
             "slug": "besiktas"
         },
@@ -5015,7 +5015,7 @@
             "slug": "bradley-braves"
         },
         "braga": {
-            "league": "Portuguese Primeira Liga",
+            "league": "UEFA Conference League",
             "name": "Braga",
             "slug": "braga"
         },
@@ -5120,7 +5120,7 @@
             "slug": "brighlingsea-regent"
         },
         "brighton-hove-albion": {
-            "league": "English Premier League",
+            "league": "UEFA Conference League",
             "name": "Brighton & Hove Albion",
             "slug": "brighton-hove-albion"
         },
@@ -5925,7 +5925,7 @@
             "slug": "carshalton-athletic"
         },
         "cartagines": {
-            "league": "Concacaf Central American Cup",
+            "league": "Costa Rican Primera Division",
             "name": "Cartagin\u00e9s",
             "slug": "cartagines"
         },
@@ -6220,12 +6220,12 @@
             "slug": "celoricense"
         },
         "celta-vigo": {
-            "league": "Spanish LALIGA",
+            "league": "UEFA Europa League",
             "name": "Celta Vigo",
             "slug": "celta-vigo"
         },
         "celtic": {
-            "league": "Scottish Premiership",
+            "league": "UEFA Europa League",
             "name": "Celtic",
             "slug": "celtic"
         },
@@ -7200,7 +7200,7 @@
             "slug": "colney-heath"
         },
         "colo-colo": {
-            "league": "Chilean Primera Divisi\u00f3n",
+            "league": "Copa Chile",
             "name": "Colo Colo",
             "slug": "colo-colo"
         },
@@ -7425,7 +7425,7 @@
             "slug": "cook-islands"
         },
         "coquimbo-unido": {
-            "league": "Chilean Primera Divisi\u00f3n",
+            "league": "Copa Chile",
             "name": "Coquimbo Unido",
             "slug": "coquimbo-unido"
         },
@@ -7735,7 +7735,7 @@
             "slug": "cruzeiro"
         },
         "crystal-palace": {
-            "league": "English Premier League",
+            "league": "UEFA Europa League",
             "name": "Crystal Palace",
             "slug": "crystal-palace"
         },
@@ -10100,7 +10100,7 @@
             "slug": "fc-juarez-women"
         },
         "fc-kbenhavn": {
-            "league": "Danish Superliga",
+            "league": "UEFA Conference League",
             "name": "F.C. K\u00f8benhavn",
             "slug": "fc-kbenhavn"
         },
@@ -10165,7 +10165,7 @@
             "slug": "fc-martinenc"
         },
         "fc-midtjylland": {
-            "league": "Danish Superliga",
+            "league": "UEFA Conference League",
             "name": "FC Midtjylland",
             "slug": "fc-midtjylland"
         },
@@ -10195,7 +10195,7 @@
             "slug": "fc-noah"
         },
         "fc-nordsjlland": {
-            "league": "Danish Superliga",
+            "league": "UEFA Conference League",
             "name": "FC Nordsj\u00e6lland",
             "slug": "fc-nordsjlland"
         },
@@ -10290,7 +10290,7 @@
             "slug": "fc-tulsa"
         },
         "fc-twente": {
-            "league": "Dutch Eredivisie",
+            "league": "UEFA Conference League",
             "name": "FC Twente",
             "slug": "fc-twente"
         },
@@ -11285,7 +11285,7 @@
             "slug": "gernika-club"
         },
         "getafe": {
-            "league": "Spanish LALIGA",
+            "league": "UEFA Conference League",
             "name": "Getafe",
             "slug": "getafe"
         },
@@ -12285,7 +12285,7 @@
             "slug": "heanor-town"
         },
         "heart-of-midlothian": {
-            "league": "Scottish Premiership",
+            "league": "UEFA Conference League",
             "name": "Heart of Midlothian",
             "slug": "heart-of-midlothian"
         },
@@ -13675,7 +13675,7 @@
             "slug": "juventude-lajense"
         },
         "juventus": {
-            "league": "Italian Serie A",
+            "league": "UEFA Europa League",
             "name": "Juventus",
             "slug": "juventus"
         },
@@ -13695,7 +13695,7 @@
             "slug": "jwaneng-galaxy"
         },
         "kaa-gent": {
-            "league": "Belgian Pro League",
+            "league": "UEFA Conference League",
             "name": "KAA Gent",
             "slug": "kaa-gent"
         },
@@ -13830,7 +13830,7 @@
             "slug": "kasimpasa"
         },
         "kauno-zalgiris": {
-            "league": "Club Friendly",
+            "league": "UEFA Conference League",
             "name": "Kauno Zalgiris",
             "slug": "kauno-zalgiris"
         },
@@ -13938,6 +13938,11 @@
             "league": "Women's International Friendly",
             "name": "Kenya Women",
             "slug": "kenya-women"
+        },
+        "kerala-blasters-fc": {
+            "league": "Indian Super League",
+            "name": "Kerala Blasters FC",
+            "slug": "kerala-blasters-fc"
         },
         "kettering-town": {
             "league": "English FA Cup Qualifying",
@@ -14250,7 +14255,7 @@
             "slug": "kuching-city"
         },
         "kups-kuopio": {
-            "league": "Club Friendly",
+            "league": "UEFA Conference League",
             "name": "KuPS Kuopio",
             "slug": "kups-kuopio"
         },
@@ -14675,7 +14680,7 @@
             "slug": "lehigh-women"
         },
         "leicester-city": {
-            "league": "English FA Cup",
+            "league": "English League One",
             "name": "Leicester City",
             "slug": "leicester-city"
         },
@@ -14895,7 +14900,7 @@
             "slug": "lille"
         },
         "lillestrom": {
-            "league": "Norwegian Eliteserien",
+            "league": "UEFA Europa League",
             "name": "Lillestrom",
             "slug": "lillestrom"
         },
@@ -15475,7 +15480,7 @@
             "slug": "lyngby-boldklub"
         },
         "lyon": {
-            "league": "French Ligue 1",
+            "league": "UEFA Europa League",
             "name": "Lyon",
             "slug": "lyon"
         },
@@ -15880,7 +15885,7 @@
             "slug": "marquette-women"
         },
         "marseille": {
-            "league": "French Ligue 1",
+            "league": "UEFA Europa League",
             "name": "Marseille",
             "slug": "marseille"
         },
@@ -16525,7 +16530,7 @@
             "slug": "mitrovica-women"
         },
         "mjallby-aif": {
-            "league": "Swedish Allsvenskan",
+            "league": "UEFA Conference League",
             "name": "Mj\u00e4llby AIF",
             "slug": "mjallby-aif"
         },
@@ -17155,7 +17160,7 @@
             "slug": "nebraska-women"
         },
         "nec-nijmegen": {
-            "league": "Dutch Eredivisie",
+            "league": "UEFA Europa League",
             "name": "NEC Nijmegen",
             "slug": "nec-nijmegen"
         },
@@ -18195,7 +18200,7 @@
             "slug": "odisha-fc"
         },
         "ofi-crete": {
-            "league": "Greek Super League",
+            "league": "UEFA Europa League",
             "name": "OFI Crete",
             "slug": "ofi-crete"
         },
@@ -18220,7 +18225,7 @@
             "slug": "oh-leuven-women"
         },
         "ohiggins": {
-            "league": "Chilean Primera Divisi\u00f3n",
+            "league": "Copa Chile",
             "name": "O'Higgins",
             "slug": "ohiggins"
         },
@@ -18380,7 +18385,7 @@
             "slug": "olympia-las-rozas"
         },
         "olympiacos": {
-            "league": "Greek Super League",
+            "league": "UEFA Europa League",
             "name": "Olympiacos",
             "slug": "olympiacos"
         },
@@ -18835,7 +18840,7 @@
             "slug": "panama-women"
         },
         "panathinaikos": {
-            "league": "Greek Super League",
+            "league": "UEFA Conference League",
             "name": "Panathinaikos",
             "slug": "panathinaikos"
         },
@@ -20245,7 +20250,7 @@
             "slug": "rb-leipzig"
         },
         "rb-salzburg": {
-            "league": "Austrian Bundesliga",
+            "league": "UEFA Europa League",
             "name": "RB Salzburg",
             "slug": "rb-salzburg"
         },
@@ -20400,7 +20405,7 @@
             "slug": "real-salt-lake"
         },
         "real-sociedad": {
-            "league": "Spanish LALIGA",
+            "league": "UEFA Europa League",
             "name": "Real Sociedad",
             "slug": "real-sociedad"
         },
@@ -21885,7 +21890,7 @@
             "slug": "sc-farense"
         },
         "sc-freiburg": {
-            "league": "German Bundesliga",
+            "league": "UEFA Conference League",
             "name": "SC Freiburg",
             "slug": "sc-freiburg"
         },
@@ -22520,7 +22525,7 @@
             "slug": "sint-maarten"
         },
         "sint-truidense": {
-            "league": "Belgian Pro League",
+            "league": "UEFA Conference League",
             "name": "Sint-Truidense",
             "slug": "sint-truidense"
         },
@@ -22590,7 +22595,7 @@
             "slug": "sjr-worksop-women"
         },
         "sk-brann": {
-            "league": "Norwegian Eliteserien",
+            "league": "UEFA Conference League",
             "name": "SK Brann",
             "slug": "sk-brann"
         },
@@ -22605,7 +22610,7 @@
             "slug": "sk-prostejov"
         },
         "sk-sturm-graz": {
-            "league": "Austrian Bundesliga",
+            "league": "UEFA Europa League",
             "name": "SK Sturm Graz",
             "slug": "sk-sturm-graz"
         },
@@ -23690,7 +23695,7 @@
             "slug": "stade-pontivy"
         },
         "stade-rennais": {
-            "league": "French Ligue 1",
+            "league": "UEFA Europa League",
             "name": "Stade Rennais",
             "slug": "stade-rennais"
         },
@@ -24000,7 +24005,7 @@
             "slug": "sul-ross-state-women"
         },
         "sunderland": {
-            "league": "English Premier League",
+            "league": "UEFA Europa League",
             "name": "Sunderland",
             "slug": "sunderland"
         },
@@ -24945,7 +24950,7 @@
             "slug": "tps"
         },
         "trabzonspor": {
-            "league": "Turkish Super Lig",
+            "league": "UEFA Conference League",
             "name": "Trabzonspor",
             "slug": "trabzonspor"
         },
@@ -25085,7 +25090,7 @@
             "slug": "ts-galaxy-fc"
         },
         "tsg-hoffenheim": {
-            "league": "German Bundesliga",
+            "league": "UEFA Europa League",
             "name": "TSG Hoffenheim",
             "slug": "tsg-hoffenheim"
         },
@@ -25745,7 +25750,7 @@
             "slug": "union-santa-fe"
         },
         "union-st-gilloise": {
-            "league": "Belgian Pro League",
+            "league": "UEFA Europa League",
             "name": "Union St.-Gilloise",
             "slug": "union-st-gilloise"
         },
@@ -25805,7 +25810,7 @@
             "slug": "universidad-catolica-quito"
         },
         "universidad-de-chile": {
-            "league": "Chilean Primera Divisi\u00f3n",
+            "league": "Copa Chile",
             "name": "Universidad de Chile",
             "slug": "universidad-de-chile"
         },

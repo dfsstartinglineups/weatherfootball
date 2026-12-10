@@ -5239,6 +5239,16 @@
         "roof": "Open",
         "surface": "Grass"
     },
+    "11051": {
+        "city": "Kochi",
+        "country": "India",
+        "id": "11051",
+        "lat": 9.93988,
+        "lon": 76.26022,
+        "name": "Jawaharlal Nehru Stadium (Kochi)",
+        "roof": "Open",
+        "surface": "Grass"
+    },
     "11052": {
         "city": "New Delhi",
         "country": "India",
@@ -5246,6 +5256,16 @@
         "lat": 28.62137,
         "lon": 77.2148,
         "name": "Jawaharlal Nehru Stadium (Delhi)",
+        "roof": "Open",
+        "surface": "Grass"
+    },
+    "11053": {
+        "city": "Chennai",
+        "country": "India",
+        "id": "11053",
+        "lat": 13.08784,
+        "lon": 80.27847,
+        "name": "Jawaharlal Nehru Stadium (Chennai)",
         "roof": "Open",
         "surface": "Grass"
     },
